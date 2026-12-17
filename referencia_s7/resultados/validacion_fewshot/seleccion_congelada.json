@@ -1,0 +1,40 @@
+{
+  "congelado_utc": "2026-12-12T12:06:03.960273+00:00",
+  "seleccion": "cuatro_ejemplos",
+  "ids": [
+    "TR-001",
+    "TR-061",
+    "TR-121",
+    "TR-181"
+  ],
+  "criterio": "Máximo acierto conjunto; desempate por esquema válido, después menos ejemplos y orden de candidatos.",
+  "resultados_validacion": {
+    "base_validacion": {
+      "casos": 30,
+      "json_valido": 30,
+      "esquema_valido": 30,
+      "categoria_correcta": 14,
+      "prioridad_correcta": 5,
+      "ambas_correctas": 3
+    },
+    "cuatro_ejemplos": {
+      "casos": 30,
+      "json_valido": 30,
+      "esquema_valido": 30,
+      "categoria_correcta": 20,
+      "prioridad_correcta": 17,
+      "ambas_correctas": 13
+    },
+    "seis_ejemplos": {
+      "casos": 30,
+      "json_valido": 30,
+      "esquema_valido": 30,
+      "categoria_correcta": 20,
+      "prioridad_correcta": 18,
+      "ambas_correctas": 13
+    }
+  },
+  "sha256_train": "a7b4d36c89b85c71dbf01060a1cddbba9ad580f55786ecee88d8905e49ef0be0",
+  "sha256_validacion": "f39fb6ec85c0c6ca014a5b86342a60a0f15aab45d3a554525b4cc7c5261b3b57",
+  "test_reserva_creado": false
+}

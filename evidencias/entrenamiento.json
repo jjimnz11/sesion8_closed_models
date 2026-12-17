@@ -1,0 +1,21 @@
+{
+  "fuente": "Capturas de consola proporcionadas por el usuario; no consultado por API",
+  "proyecto": "ai-engineering-sesion-8-517520",
+  "numero_proyecto": "40116224815",
+  "trabajo": "projects/40116224815/locations/us-central1/tuningJobs/4453152049613242368",
+  "modelo_base": "gemini-3.1-flash-lite",
+  "region_entrenamiento": "us-central1",
+  "region_inferencia": "us",
+  "estado_observado": "Sin errores",
+  "epocas": 3,
+  "ejemplos_entrenamiento": 240,
+  "tokens_dataset": 60286,
+  "finalizada_hora_madrid": "2026-12-13T01:08:30+01:00",
+  "coste_bruto_eur_observado": 0.49,
+  "credito_promocional": "Informe mostraba compensación; promoción concreta pendiente de identificar",
+  "endpoint": "projects/40116224815/locations/us/endpoints/2293352557122158592",
+  "endpoint_estado_observado": "Listo",
+  "version_modelo": 1,
+  "punto_control_endpoint": 4,
+  "endpoint_verificado_hora_madrid": "2026-12-15T18:31:06+01:00"
+}

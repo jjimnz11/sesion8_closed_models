@@ -1,0 +1,59 @@
+condicion,id,incidencia,categoria_objetivo,categoria_predicha,prioridad_objetivo,prioridad_predicha
+qwen_base,RES-01,"Mi usuario acepta la clave, pero el sistema de identidad me devuelve al formulario de entrada una y otra vez; no puedo acceder.",acceso,tecnico,media,alta
+qwen_base,RES-02,He cambiado de teléfono y mi aplicación de autenticación ya no vincula mi cuenta; he quedado fuera de la plataforma.,acceso,tecnico,media,alta
+qwen_base,RES-03,La invitación a mi cuenta nueva indica que el enlace no es válido y no puedo completar el acceso.,acceso,acceso,media,alta
+qwen_base,RES-04,Ningún integrante del grupo de tarde puede autenticarse: el inicio de sesión rechaza todas nuestras cuentas.,acceso,tecnico,alta,alta
+qwen_base,RES-05,"Después de identificarme con mi usuario aparece el perfil de otra persona, incluida su dirección privada.",acceso,tecnico,alta,alta
+qwen_base,RES-06,A toda la promoción le han desaparecido los permisos de acceso al aula y nadie puede entrar.,acceso,tecnico,alta,alta
+qwen_base,RES-07,"Puedo entrar con normalidad, pero me gustaría poder activar una llave física como segundo factor de mi cuenta.",acceso,consulta,baja,media
+qwen_base,RES-08,Sigo accediendo correctamente y quiero saber dónde puedo revisar las sesiones abiertas de mi usuario.,acceso,consulta,baja,media
+qwen_base,RES-09,En el recibo de mi inscripción se ha sumado una comisión que no figuraba en el precio que acepté.,facturacion,tecnico,media,alta
+qwen_base,RES-10,Se ha aplicado a mi tarjeta el importe de una matrícula distinta a la que contraté.,facturacion,consulta,media,media
+qwen_base,RES-11,"Me cobraron la cuota mensual, pero en mi cuenta la misma cuota sigue figurando como impagada.",facturacion,tecnico,media,alta
+qwen_base,RES-12,La factura de mi compra tiene un número fiscal equivocado y necesito solicitar su rectificación.,facturacion,facturacion,media,alta
+qwen_base,RES-14,Al consultar mi recibo puedo descargar facturas de terceros con sus direcciones y datos fiscales privados.,facturacion,consulta,alta,media
+qwen_base,RES-15,Antes de inscribirme quiero saber si el precio anunciado incluye los impuestos; aún no he hecho ningún pago.,facturacion,consulta,baja,media
+qwen_base,RES-16,¿Ofrecéis algún descuento por contratar dos cursos juntos? Estoy consultando las tarifas para decidirme.,facturacion,consulta,baja,media
+qwen_base,RES-17,"Intento guardar mi respuesta en el cuestionario, pero el botón de confirmar se queda bloqueado y no puedo terminarlo.",tecnico,tecnico,media,alta
+qwen_base,RES-18,El archivo de apuntes se descarga vacío en mi equipo y no puedo leer el contenido que necesito.,tecnico,consulta,media,baja
+qwen_base,RES-19,"El editor elimina todo lo que escribo al pulsar guardar, así que no consigo entregar mi ejercicio.",tecnico,tecnico,media,alta
+qwen_base,RES-22,Una descarga de recursos del aula incluye un documento con teléfonos privados de otros alumnos que no deberían mostrarse.,tecnico,consulta,alta,media
+qwen_base,RES-23,"Los botones del reproductor se superponen un poco al reducir la ventana, pero todos funcionan y puedo seguir la lección.",tecnico,consulta,baja,media
+qwen_base,RES-24,"La barra de progreso del vídeo muestra un porcentaje erróneo, aunque el vídeo se reproduce entero sin bloquearse.",tecnico,consulta,baja,media
+qwen_base,RES-25,¿En qué fecha está prevista la sesión de bienvenida del siguiente grupo?,consulta,consulta,baja,media
+qwen_base,RES-26,Me gustaría saber si habrá una sesión de orientación profesional al finalizar el programa.,consulta,consulta,baja,media
+qwen_base,RES-27,¿Se entrega algún justificante de asistencia a las sesiones en directo?,consulta,consulta,baja,media
+qwen_base,RES-28,¿Qué libros recomendáis para repasar los conceptos antes de empezar el programa?,consulta,consulta,baja,media
+qwen_base,RES-29,"Gracias por la explicación de hoy, me ha quedado todo claro y no necesito ayuda adicional.",consulta,consulta,baja,media
+qwen_base,RES-30,"Necesito ayuda con algo del curso, pero todavía no puedo concretar qué sucede ni dónde ocurre.",consulta,consulta,baja,media
+qwen_fewshot,RES-01,"Mi usuario acepta la clave, pero el sistema de identidad me devuelve al formulario de entrada una y otra vez; no puedo acceder.",acceso,tecnico,media,media
+qwen_fewshot,RES-02,He cambiado de teléfono y mi aplicación de autenticación ya no vincula mi cuenta; he quedado fuera de la plataforma.,acceso,tecnico,media,media
+qwen_fewshot,RES-04,Ningún integrante del grupo de tarde puede autenticarse: el inicio de sesión rechaza todas nuestras cuentas.,acceso,tecnico,alta,alta
+qwen_fewshot,RES-05,"Después de identificarme con mi usuario aparece el perfil de otra persona, incluida su dirección privada.",acceso,tecnico,alta,media
+qwen_fewshot,RES-06,A toda la promoción le han desaparecido los permisos de acceso al aula y nadie puede entrar.,acceso,tecnico,alta,alta
+qwen_fewshot,RES-07,"Puedo entrar con normalidad, pero me gustaría poder activar una llave física como segundo factor de mi cuenta.",acceso,tecnico,baja,media
+qwen_fewshot,RES-08,Sigo accediendo correctamente y quiero saber dónde puedo revisar las sesiones abiertas de mi usuario.,acceso,consulta,baja,baja
+qwen_fewshot,RES-13,A todos los miembros del grupo nos han cargado una mensualidad adicional que no correspondía.,facturacion,facturacion,alta,media
+qwen_fewshot,RES-14,Al consultar mi recibo puedo descargar facturas de terceros con sus direcciones y datos fiscales privados.,facturacion,consulta,alta,baja
+qwen_fewshot,RES-15,Antes de inscribirme quiero saber si el precio anunciado incluye los impuestos; aún no he hecho ningún pago.,facturacion,consulta,baja,baja
+qwen_fewshot,RES-16,¿Ofrecéis algún descuento por contratar dos cursos juntos? Estoy consultando las tarifas para decidirme.,facturacion,consulta,baja,baja
+qwen_fewshot,RES-21,La herramienta de ejercicios ha dejado de responder a toda la promoción; ningún alumno puede enviar su trabajo.,tecnico,tecnico,alta,media
+qwen_fewshot,RES-22,Una descarga de recursos del aula incluye un documento con teléfonos privados de otros alumnos que no deberían mostrarse.,tecnico,tecnico,alta,media
+qwen_fewshot,RES-23,"Los botones del reproductor se superponen un poco al reducir la ventana, pero todos funcionan y puedo seguir la lección.",tecnico,tecnico,baja,media
+qwen_fewshot,RES-24,"La barra de progreso del vídeo muestra un porcentaje erróneo, aunque el vídeo se reproduce entero sin bloquearse.",tecnico,tecnico,baja,media
+qwen_lora,RES-08,Sigo accediendo correctamente y quiero saber dónde puedo revisar las sesiones abiertas de mi usuario.,acceso,tecnico,baja,baja
+qwen_lora,RES-13,A todos los miembros del grupo nos han cargado una mensualidad adicional que no correspondía.,facturacion,facturacion,alta,media
+qwen_lora,RES-27,¿Se entrega algún justificante de asistencia a las sesiones en directo?,consulta,acceso,baja,baja
+gemini_base,RES-07,"Puedo entrar con normalidad, pero me gustaría poder activar una llave física como segundo factor de mi cuenta.",acceso,consulta,baja,baja
+gemini_base,RES-08,Sigo accediendo correctamente y quiero saber dónde puedo revisar las sesiones abiertas de mi usuario.,acceso,consulta,baja,baja
+gemini_base,RES-15,Antes de inscribirme quiero saber si el precio anunciado incluye los impuestos; aún no he hecho ningún pago.,facturacion,consulta,baja,baja
+gemini_base,RES-16,¿Ofrecéis algún descuento por contratar dos cursos juntos? Estoy consultando las tarifas para decidirme.,facturacion,consulta,baja,baja
+gemini_ajustado,RES-07,"Puedo entrar con normalidad, pero me gustaría poder activar una llave física como segundo factor de mi cuenta.",acceso,consulta,baja,baja
+gemini_ajustado,RES-08,Sigo accediendo correctamente y quiero saber dónde puedo revisar las sesiones abiertas de mi usuario.,acceso,consulta,baja,baja
+gemini_ajustado,RES-15,Antes de inscribirme quiero saber si el precio anunciado incluye los impuestos; aún no he hecho ningún pago.,facturacion,consulta,baja,baja
+gemini_ajustado,RES-16,¿Ofrecéis algún descuento por contratar dos cursos juntos? Estoy consultando las tarifas para decidirme.,facturacion,consulta,baja,baja
+claude,RES-07,"Puedo entrar con normalidad, pero me gustaría poder activar una llave física como segundo factor de mi cuenta.",acceso,consulta,baja,baja
+claude,RES-08,Sigo accediendo correctamente y quiero saber dónde puedo revisar las sesiones abiertas de mi usuario.,acceso,consulta,baja,baja
+claude,RES-14,Al consultar mi recibo puedo descargar facturas de terceros con sus direcciones y datos fiscales privados.,facturacion,tecnico,alta,alta
+claude,RES-15,Antes de inscribirme quiero saber si el precio anunciado incluye los impuestos; aún no he hecho ningún pago.,facturacion,consulta,baja,baja
+claude,RES-16,¿Ofrecéis algún descuento por contratar dos cursos juntos? Estoy consultando las tarifas para decidirme.,facturacion,consulta,baja,baja

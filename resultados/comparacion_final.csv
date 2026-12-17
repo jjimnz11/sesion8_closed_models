@@ -1,0 +1,7 @@
+condicion,modelo,proveedor_hardware,casos,json_valido_n,json_valido_pct,esquema_valido_n,esquema_valido_pct,categoria_correcta_n,categoria_correcta_pct,prioridad_correcta_n,prioridad_correcta_pct,ambas_correctas_n,ambas_correctas_pct,latencia_mediana_s,tokens_entrada,tokens_salida,coste_inferencia_usd
+qwen_base,Qwen base,"Local: Mac, PyTorch MPS",30,30,100.0,30,100.0,13,43.33,7,23.33,3,10.0,2.0636561250139493,8237,1453,
+qwen_fewshot,Qwen few-shot,"Local: Mac, PyTorch MPS",30,30,100.0,30,100.0,20,66.67,22,73.33,15,50.0,1.934233416483039,15317,1208,
+qwen_lora,Qwen ajustado,"Local: Mac, PyTorch MPS",30,30,100.0,30,100.0,28,93.33,29,96.67,27,90.0,1.840139937499771,8237,1159,
+gemini_base,Gemini base,"Google Cloud, multirregión us",30,30,100.0,30,100.0,26,86.67,30,100.0,26,86.67,1.68784233299084,6907,1817,
+gemini_ajustado,Gemini ajustado,"Google Cloud, multirregión us",30,30,100.0,30,100.0,26,86.67,30,100.0,26,86.67,5.444531645509414,6907,935,
+claude,Claude Haiku 4.5 + few-shot,Anthropic API directa,30,30,100.0,30,100.0,25,83.33,30,100.0,25,83.33,1.0509283744904678,16741,1786,

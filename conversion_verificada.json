@@ -1,0 +1,37 @@
+{
+  "origen": "/Users/jesusjimenezpozo/Desktop/AI ENGINEERING/sesion 7 - modelos open source/sesion-7-finetuning",
+  "huellas_s7_verificadas": {
+    "datos/train.jsonl": "a7b4d36c89b85c71dbf01060a1cddbba9ad580f55786ecee88d8905e49ef0be0",
+    "datos/validacion.jsonl": "f39fb6ec85c0c6ca014a5b86342a60a0f15aab45d3a554525b4cc7c5261b3b57",
+    "datos/test.jsonl": "fda4491e3766360146bfd374b939d13d419aa0bce39bc0dc1b0f1c3b65357209",
+    "prompts/basico.txt": "2fcf082aecc6db36204cb6a2b4fed46cdee053317dd29d15470663c00e2aea96",
+    "prompts/fewshot-ids.json": "d93f52afe073cf5123c7bbd90113f39956ddee177ff7d17c71273f9ef07b626f"
+  },
+  "particiones": {
+    "train": {
+      "ejemplos": 240,
+      "caracteres_contenido": 281876,
+      "archivo": "para_subir/train_gemini.jsonl",
+      "sha256": "bccec7eecb31ed0ee1c01985839c66bef343668ca55d2358b4b26a82a944cccb"
+    },
+    "validacion": {
+      "ejemplos": 30,
+      "caracteres_contenido": 34607,
+      "archivo": "para_subir/validacion_gemini.jsonl",
+      "sha256": "f99ed34357600009fc46d855f2a5914fc511c2d3cc90fad9f2411ef51a9abdb9"
+    },
+    "test": {
+      "ejemplos": 30,
+      "caracteres_contenido": 35920,
+      "archivo": "evaluacion_reservada/test_gemini.jsonl",
+      "sha256": "6620a5707c23ae2a0c4d7c40d2a62ed6b9ebe6f2c92ad6730bf46a2526883892"
+    }
+  },
+  "comprobaciones": [
+    "IDs, textos y familias separados",
+    "few-shot solo de train",
+    "conversión reversible sin cambios en contenidos",
+    "test separado: NO subir para entrenamiento ni validación"
+  ],
+  "formato_documentado": "https://docs.cloud.google.com/gemini/platform/models/capabilities/tuning/supervised-tuning/prepare-data"
+}

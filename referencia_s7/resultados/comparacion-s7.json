@@ -1,0 +1,47 @@
+{
+  "qwen_base": {
+    "casos": 30,
+    "modelos": [
+      "Qwen/Qwen3-0.6B"
+    ],
+    "rutas": [],
+    "json_valido": 30,
+    "esquema_valido": 30,
+    "categoria_correcta": 13,
+    "prioridad_correcta": 7,
+    "ambas_correctas": 3,
+    "errores": 0,
+    "latencia_mediana_s": 2.0636561250139493,
+    "coste_usd": null
+  },
+  "qwen_fewshot": {
+    "casos": 30,
+    "modelos": [
+      "Qwen/Qwen3-0.6B"
+    ],
+    "rutas": [],
+    "json_valido": 30,
+    "esquema_valido": 30,
+    "categoria_correcta": 20,
+    "prioridad_correcta": 22,
+    "ambas_correctas": 15,
+    "errores": 0,
+    "latencia_mediana_s": 1.934233416483039,
+    "coste_usd": null
+  },
+  "qwen_lora": {
+    "casos": 30,
+    "modelos": [
+      "Qwen/Qwen3-0.6B"
+    ],
+    "rutas": [],
+    "json_valido": 30,
+    "esquema_valido": 30,
+    "categoria_correcta": 28,
+    "prioridad_correcta": 29,
+    "ambas_correctas": 27,
+    "errores": 0,
+    "latencia_mediana_s": 1.840139937499771,
+    "coste_usd": null
+  }
+}

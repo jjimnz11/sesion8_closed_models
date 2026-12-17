@@ -1,0 +1,7 @@
+condicion,estado,intentos,json_valido_porcentaje,categoria_correcta_porcentaje,prioridad_correcta_porcentaje,esquema_valido_porcentaje,latencia_mediana_s,coste_usd
+qwen_base,completa,30,100.0,43.33,23.33,100.0,2.0636561250139493,
+qwen_fewshot,completa,30,100.0,66.67,73.33,100.0,1.934233416483039,
+qwen_lora,completa,30,100.0,93.33,96.67,100.0,1.840139937499771,
+gemini_base,completa,30,100.0,86.67,100.0,100.0,1.68784233299084,
+gemini_ajustado,completa,30,100.0,86.67,100.0,100.0,5.444531645509414,
+claude,completa,30,100.0,83.33,100.0,100.0,1.0509283744904678,
